@@ -1,0 +1,5 @@
+data/
+target/
+.bloop/
+.metals/
+.bsp/

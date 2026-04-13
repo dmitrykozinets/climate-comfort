@@ -1,0 +1,802 @@
+{
+  "cities" : [
+    {
+      "name" : "Brooklyn",
+      "station" : "72502",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 0.6,
+          "tmax" : 4.6,
+          "prcp" : 87.6,
+          "rhum" : null,
+          "wspd" : 17.2,
+          "tsun" : null
+        },
+        {
+          "month" : 2,
+          "tavg" : 1.8,
+          "tmax" : 6.2,
+          "prcp" : 75.7,
+          "rhum" : null,
+          "wspd" : 17.4,
+          "tsun" : null
+        },
+        {
+          "month" : 3,
+          "tavg" : 6.0,
+          "tmax" : 10.7,
+          "prcp" : 104.8,
+          "rhum" : null,
+          "wspd" : 17.9,
+          "tsun" : null
+        },
+        {
+          "month" : 4,
+          "tavg" : 12.0,
+          "tmax" : 17.1,
+          "prcp" : 98.4,
+          "rhum" : null,
+          "wspd" : 16.9,
+          "tsun" : null
+        },
+        {
+          "month" : 5,
+          "tavg" : 17.6,
+          "tmax" : 22.8,
+          "prcp" : 100.8,
+          "rhum" : null,
+          "wspd" : 14.9,
+          "tsun" : null
+        },
+        {
+          "month" : 6,
+          "tavg" : 22.8,
+          "tmax" : 27.9,
+          "prcp" : 110.2,
+          "rhum" : null,
+          "wspd" : 14.5,
+          "tsun" : null
+        },
+        {
+          "month" : 7,
+          "tavg" : 25.8,
+          "tmax" : 30.7,
+          "prcp" : 118.5,
+          "rhum" : null,
+          "wspd" : 14.0,
+          "tsun" : null
+        },
+        {
+          "month" : 8,
+          "tavg" : 24.8,
+          "tmax" : 29.5,
+          "prcp" : 105.4,
+          "rhum" : null,
+          "wspd" : 13.3,
+          "tsun" : null
+        },
+        {
+          "month" : 9,
+          "tavg" : 20.8,
+          "tmax" : 25.6,
+          "prcp" : 97.0,
+          "rhum" : null,
+          "wspd" : 14.0,
+          "tsun" : null
+        },
+        {
+          "month" : 10,
+          "tavg" : 14.4,
+          "tmax" : 19.1,
+          "prcp" : 96.2,
+          "rhum" : null,
+          "wspd" : 15.0,
+          "tsun" : null
+        },
+        {
+          "month" : 11,
+          "tavg" : 8.5,
+          "tmax" : 12.9,
+          "prcp" : 84.5,
+          "rhum" : null,
+          "wspd" : 15.7,
+          "tsun" : null
+        },
+        {
+          "month" : 12,
+          "tavg" : 3.4,
+          "tmax" : 7.3,
+          "prcp" : 105.2,
+          "rhum" : null,
+          "wspd" : 16.6,
+          "tsun" : null
+        }
+      ]
+    },
+    {
+      "name" : "Boston",
+      "station" : "72509",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : -1.0,
+          "tmax" : 2.9,
+          "prcp" : 83.7,
+          "rhum" : null,
+          "wspd" : 19.9,
+          "tsun" : null
+        },
+        {
+          "month" : 2,
+          "tavg" : 0.0,
+          "tmax" : 4.1,
+          "prcp" : 79.1,
+          "rhum" : null,
+          "wspd" : 19.9,
+          "tsun" : null
+        },
+        {
+          "month" : 3,
+          "tavg" : 3.6,
+          "tmax" : 7.6,
+          "prcp" : 105.0,
+          "rhum" : null,
+          "wspd" : 20.5,
+          "tsun" : null
+        },
+        {
+          "month" : 4,
+          "tavg" : 9.2,
+          "tmax" : 13.6,
+          "prcp" : 91.2,
+          "rhum" : null,
+          "wspd" : 19.5,
+          "tsun" : null
+        },
+        {
+          "month" : 5,
+          "tavg" : 14.8,
+          "tmax" : 19.3,
+          "prcp" : 82.5,
+          "rhum" : null,
+          "wspd" : 17.5,
+          "tsun" : null
+        },
+        {
+          "month" : 6,
+          "tavg" : 20.1,
+          "tmax" : 24.7,
+          "prcp" : 98.8,
+          "rhum" : null,
+          "wspd" : 16.5,
+          "tsun" : null
+        },
+        {
+          "month" : 7,
+          "tavg" : 23.5,
+          "tmax" : 28.0,
+          "prcp" : 81.9,
+          "rhum" : null,
+          "wspd" : 16.0,
+          "tsun" : null
+        },
+        {
+          "month" : 8,
+          "tavg" : 22.8,
+          "tmax" : 27.0,
+          "prcp" : 80.1,
+          "rhum" : null,
+          "wspd" : 15.6,
+          "tsun" : null
+        },
+        {
+          "month" : 9,
+          "tavg" : 18.8,
+          "tmax" : 23.0,
+          "prcp" : 90.3,
+          "rhum" : null,
+          "wspd" : 16.3,
+          "tsun" : null
+        },
+        {
+          "month" : 10,
+          "tavg" : 12.8,
+          "tmax" : 16.9,
+          "prcp" : 101.2,
+          "rhum" : null,
+          "wspd" : 17.8,
+          "tsun" : null
+        },
+        {
+          "month" : 11,
+          "tavg" : 7.2,
+          "tmax" : 11.0,
+          "prcp" : 92.9,
+          "rhum" : null,
+          "wspd" : 18.1,
+          "tsun" : null
+        },
+        {
+          "month" : 12,
+          "tavg" : 2.2,
+          "tmax" : 5.8,
+          "prcp" : 106.9,
+          "rhum" : null,
+          "wspd" : 19.4,
+          "tsun" : null
+        }
+      ]
+    },
+    {
+      "name" : "London",
+      "station" : "03772",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 5.6,
+          "tmax" : 8.2,
+          "prcp" : 58.8,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 3676.0
+        },
+        {
+          "month" : 2,
+          "tavg" : 6.0,
+          "tmax" : 8.9,
+          "prcp" : 45.2,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 4847.0
+        },
+        {
+          "month" : 3,
+          "tavg" : 7.9,
+          "tmax" : 11.6,
+          "prcp" : 37.9,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 7254.0
+        },
+        {
+          "month" : 4,
+          "tavg" : 10.4,
+          "tmax" : 14.9,
+          "prcp" : 43.2,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10238.0
+        },
+        {
+          "month" : 5,
+          "tavg" : 13.6,
+          "tmax" : 18.2,
+          "prcp" : 45.9,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 11665.0
+        },
+        {
+          "month" : 6,
+          "tavg" : 16.8,
+          "tmax" : 21.5,
+          "prcp" : 46.7,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 11681.0
+        },
+        {
+          "month" : 7,
+          "tavg" : 19.0,
+          "tmax" : 23.8,
+          "prcp" : 45.9,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 12028.0
+        },
+        {
+          "month" : 8,
+          "tavg" : 18.6,
+          "tmax" : 23.3,
+          "prcp" : 53.2,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 11248.0
+        },
+        {
+          "month" : 9,
+          "tavg" : 15.8,
+          "tmax" : 20.1,
+          "prcp" : 50.6,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 9101.0
+        },
+        {
+          "month" : 10,
+          "tavg" : 12.3,
+          "tmax" : 15.7,
+          "prcp" : 64.3,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 6498.0
+        },
+        {
+          "month" : 11,
+          "tavg" : 8.4,
+          "tmax" : 11.3,
+          "prcp" : 66.7,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 4149.0
+        },
+        {
+          "month" : 12,
+          "tavg" : 6.0,
+          "tmax" : 8.5,
+          "prcp" : 56.8,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 3285.0
+        }
+      ]
+    },
+    {
+      "name" : "Tokyo",
+      "station" : "47662",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 6.3,
+          "tmax" : 10.0,
+          "prcp" : 59.8,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 11534.0
+        },
+        {
+          "month" : 2,
+          "tavg" : 6.9,
+          "tmax" : 10.8,
+          "prcp" : 56.6,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10281.0
+        },
+        {
+          "month" : 3,
+          "tavg" : 10.0,
+          "tmax" : 14.0,
+          "prcp" : 116.6,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10292.0
+        },
+        {
+          "month" : 4,
+          "tavg" : 14.8,
+          "tmax" : 19.0,
+          "prcp" : 134.1,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10835.0
+        },
+        {
+          "month" : 5,
+          "tavg" : 19.6,
+          "tmax" : 23.5,
+          "prcp" : 139.9,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10581.0
+        },
+        {
+          "month" : 6,
+          "tavg" : 22.8,
+          "tmax" : 26.0,
+          "prcp" : 168.0,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 7368.0
+        },
+        {
+          "month" : 7,
+          "tavg" : 26.7,
+          "tmax" : 30.0,
+          "prcp" : 156.5,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 8882.0
+        },
+        {
+          "month" : 8,
+          "tavg" : 28.1,
+          "tmax" : 31.5,
+          "prcp" : 154.7,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10666.0
+        },
+        {
+          "month" : 9,
+          "tavg" : 24.4,
+          "tmax" : 27.6,
+          "prcp" : 220.5,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 7867.0
+        },
+        {
+          "month" : 10,
+          "tavg" : 19.0,
+          "tmax" : 22.2,
+          "prcp" : 237.0,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 7777.0
+        },
+        {
+          "month" : 11,
+          "tavg" : 13.8,
+          "tmax" : 17.2,
+          "prcp" : 96.5,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 9012.0
+        },
+        {
+          "month" : 12,
+          "tavg" : 8.7,
+          "tmax" : 12.4,
+          "prcp" : 58.1,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10364.0
+        }
+      ]
+    },
+    {
+      "name" : "Madrid",
+      "station" : "08222",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 6.5,
+          "tmax" : 10.0,
+          "prcp" : 32.1,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 8502.0
+        },
+        {
+          "month" : 2,
+          "tavg" : 8.0,
+          "tmax" : 12.2,
+          "prcp" : 33.5,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 9861.0
+        },
+        {
+          "month" : 3,
+          "tavg" : 11.2,
+          "tmax" : 16.2,
+          "prcp" : 35.4,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 12484.0
+        },
+        {
+          "month" : 4,
+          "tavg" : 13.6,
+          "tmax" : 18.9,
+          "prcp" : 46.2,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 14691.0
+        },
+        {
+          "month" : 5,
+          "tavg" : 17.6,
+          "tmax" : 23.2,
+          "prcp" : 48.8,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 16390.0
+        },
+        {
+          "month" : 6,
+          "tavg" : 22.7,
+          "tmax" : 28.9,
+          "prcp" : 19.6,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 19325.0
+        },
+        {
+          "month" : 7,
+          "tavg" : 26.1,
+          "tmax" : 32.7,
+          "prcp" : 9.2,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 21333.0
+        },
+        {
+          "month" : 8,
+          "tavg" : 25.6,
+          "tmax" : 32.0,
+          "prcp" : 10.4,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 19975.0
+        },
+        {
+          "month" : 9,
+          "tavg" : 21.0,
+          "tmax" : 26.5,
+          "prcp" : 23.7,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 15655.0
+        },
+        {
+          "month" : 10,
+          "tavg" : 15.4,
+          "tmax" : 19.7,
+          "prcp" : 64.3,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 10740.0
+        },
+        {
+          "month" : 11,
+          "tavg" : 10.0,
+          "tmax" : 13.5,
+          "prcp" : 53.3,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 8880.0
+        },
+        {
+          "month" : 12,
+          "tavg" : 7.0,
+          "tmax" : 10.3,
+          "prcp" : 42.1,
+          "rhum" : null,
+          "wspd" : null,
+          "tsun" : 7152.0
+        }
+      ]
+    },
+    {
+      "name" : "San Diego",
+      "station" : "72290",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 14.4,
+          "tmax" : 18.8,
+          "prcp" : 50.3,
+          "rhum" : null,
+          "wspd" : 7.8,
+          "tsun" : null
+        },
+        {
+          "month" : 2,
+          "tavg" : 14.8,
+          "tmax" : 18.7,
+          "prcp" : 55.5,
+          "rhum" : null,
+          "wspd" : 9.5,
+          "tsun" : null
+        },
+        {
+          "month" : 3,
+          "tavg" : 15.7,
+          "tmax" : 19.1,
+          "prcp" : 37.0,
+          "rhum" : null,
+          "wspd" : 10.3,
+          "tsun" : null
+        },
+        {
+          "month" : 4,
+          "tavg" : 16.9,
+          "tmax" : 20.1,
+          "prcp" : 17.4,
+          "rhum" : null,
+          "wspd" : 11.3,
+          "tsun" : null
+        },
+        {
+          "month" : 5,
+          "tavg" : 18.0,
+          "tmax" : 20.6,
+          "prcp" : 7.1,
+          "rhum" : null,
+          "wspd" : 11.5,
+          "tsun" : null
+        },
+        {
+          "month" : 6,
+          "tavg" : 19.3,
+          "tmax" : 21.7,
+          "prcp" : 1.2,
+          "rhum" : null,
+          "wspd" : 11.2,
+          "tsun" : null
+        },
+        {
+          "month" : 7,
+          "tavg" : 21.3,
+          "tmax" : 23.8,
+          "prcp" : 2.1,
+          "rhum" : null,
+          "wspd" : 10.9,
+          "tsun" : null
+        },
+        {
+          "month" : 8,
+          "tavg" : 22.3,
+          "tmax" : 25.0,
+          "prcp" : 0.2,
+          "rhum" : null,
+          "wspd" : 10.6,
+          "tsun" : null
+        },
+        {
+          "month" : 9,
+          "tavg" : 21.9,
+          "tmax" : 24.9,
+          "prcp" : 3.0,
+          "rhum" : null,
+          "wspd" : 10.2,
+          "tsun" : null
+        },
+        {
+          "month" : 10,
+          "tavg" : 19.8,
+          "tmax" : 23.4,
+          "prcp" : 12.7,
+          "rhum" : null,
+          "wspd" : 8.7,
+          "tsun" : null
+        },
+        {
+          "month" : 11,
+          "tavg" : 16.8,
+          "tmax" : 21.2,
+          "prcp" : 20.1,
+          "rhum" : null,
+          "wspd" : 7.6,
+          "tsun" : null
+        },
+        {
+          "month" : 12,
+          "tavg" : 14.2,
+          "tmax" : 18.6,
+          "prcp" : 42.2,
+          "rhum" : null,
+          "wspd" : 7.5,
+          "tsun" : null
+        }
+      ]
+    },
+    {
+      "name" : "Miami",
+      "station" : "72202",
+      "monthlyData" : [
+        {
+          "month" : 1,
+          "tavg" : 20.4,
+          "tmax" : 24.7,
+          "prcp" : 46.6,
+          "rhum" : null,
+          "wspd" : 13.2,
+          "tsun" : null
+        },
+        {
+          "month" : 2,
+          "tavg" : 21.6,
+          "tmax" : 25.8,
+          "prcp" : 54.5,
+          "rhum" : null,
+          "wspd" : 13.4,
+          "tsun" : null
+        },
+        {
+          "month" : 3,
+          "tavg" : 22.9,
+          "tmax" : 27.1,
+          "prcp" : 63.1,
+          "rhum" : null,
+          "wspd" : 15.0,
+          "tsun" : null
+        },
+        {
+          "month" : 4,
+          "tavg" : 24.9,
+          "tmax" : 28.8,
+          "prcp" : 84.9,
+          "rhum" : null,
+          "wspd" : 15.4,
+          "tsun" : null
+        },
+        {
+          "month" : 5,
+          "tavg" : 26.8,
+          "tmax" : 30.6,
+          "prcp" : 157.0,
+          "rhum" : null,
+          "wspd" : 14.2,
+          "tsun" : null
+        },
+        {
+          "month" : 6,
+          "tavg" : 28.2,
+          "tmax" : 31.9,
+          "prcp" : 266.8,
+          "rhum" : null,
+          "wspd" : 11.6,
+          "tsun" : null
+        },
+        {
+          "month" : 7,
+          "tavg" : 29.0,
+          "tmax" : 32.7,
+          "prcp" : 185.6,
+          "rhum" : null,
+          "wspd" : 11.2,
+          "tsun" : null
+        },
+        {
+          "month" : 8,
+          "tavg" : 29.0,
+          "tmax" : 32.7,
+          "prcp" : 241.8,
+          "rhum" : null,
+          "wspd" : 10.9,
+          "tsun" : null
+        },
+        {
+          "month" : 9,
+          "tavg" : 28.4,
+          "tmax" : 31.8,
+          "prcp" : 259.3,
+          "rhum" : null,
+          "wspd" : 11.3,
+          "tsun" : null
+        },
+        {
+          "month" : 10,
+          "tavg" : 26.8,
+          "tmax" : 30.1,
+          "prcp" : 192.6,
+          "rhum" : null,
+          "wspd" : 13.2,
+          "tsun" : null
+        },
+        {
+          "month" : 11,
+          "tavg" : 23.8,
+          "tmax" : 27.5,
+          "prcp" : 89.9,
+          "rhum" : null,
+          "wspd" : 13.3,
+          "tsun" : null
+        },
+        {
+          "month" : 12,
+          "tavg" : 21.8,
+          "tmax" : 25.8,
+          "prcp" : 62.0,
+          "rhum" : null,
+          "wspd" : 12.7,
+          "tsun" : null
+        }
+      ]
+    }
+  ]
+}
